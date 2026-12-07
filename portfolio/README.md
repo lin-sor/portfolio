@@ -13,4 +13,4 @@ portfolio/<project>/
 
 Projects: wmos-gift-box · minecraft-live · wsp-marievik · reflect · edblad · trophy-belt · hm-home · golf-event · t-drink · sevron
 
-Later, the site can read these folders directly (for example, a small script that builds `drafts/data.js` from each README), so a new project only needs a new folder.
+Later, the site can read these folders directly (for example, a small script that builds the site's data file from each README), so a new project only needs a new folder.

@@ -31,33 +31,5 @@
 ## Folder structure
 `portfolio/<project>/` holds each project's README (facts, texts, image order), `images/`, `video/`, `pdf-pages/` (reference) and `source/`. See `portfolio/README.md`.
 
-## Layout directions to compare (`drafts/`)
-Open `drafts/index.html`. There is one subfolder per inspiration; see `drafts/README.md`. Each direction uses the real PDF pages as placeholder images.
-- **E: Full-screen one-pager (main direction).** One project per screen. Each scroll is one slow, locked transition: a wipe, image parallax, then the text rises line by line. Has an index overlay, side navigation, and keyboard and swipe support. Tune it with `--dur` / `--ease` at the top of `drafts/02-fullscreen-pond/e.html`. Reference: "ponddesign" (URL still needed).
-- **SDL: Stockholm Design Lab feel** (`drafts/03-sdl/`). White, Swiss grid, quiet project pages.
-- **A: Index list.** Numbered list of clients and projects. On hover, an image follows the cursor. Calm and typographic. Fits a "systems" designer.
-- **B: Sticky case study.** Text stays pinned on the left while the images scroll past on the right. Keeps the PDF's side strip.
-- **C: Horizontal reel.** Scrolling down moves a strip of projects sideways, like flipping through the PDF.
-- **D: Editorial grid + filter.** Grid with discipline filters (Industrial / Packaging / Spatial / 3D).
-
-## Inspiration
-- Muzli, *100 Best Designer Portfolio Websites of 2026*: https://muz.li/blog/top-100-most-creative-and-unique-portfolio-websites-of-2025/
-- Awwwards, portfolio winners: https://www.awwwards.com/inspiration_search/winner_category_portfolio/
-- Sylvain Theyssens (index + hover, direction A): https://www.commarts.com/webpicks/sylvain-theyssens
-- Simplestfolio (index + floating image, A): https://www.framer.com/marketplace/templates/simplestfolio/
-- Awwwards, fullscreen sticky case studies (B): https://www.awwwards.com/inspiration/fullscreen-case-studies-sticky-scroll-animation-noxediem-creative-production
-- Awwwards, horizontal case scroll (C): https://www.awwwards.com/inspiration/horizontal-case-scroll-stercq
-- Codrops, Gianluca Gradogna Portfolio '25 build: https://tympanus.net/codrops/2025/01/30/case-study-gianluca-gradogna-portfolio-25/
-
-## Landing film (ref: Propeller)
-propellerdesign.com opens with a full-screen, muted, looping showreel: about 30s of hard cuts, roughly 1s per shot, with no text or transitions. The shots alternate **process** (sketching, CAD, models), **product detail** (macro) and **context/use** (drone shots, in use, app). The colour is calm and consistent. Full notes: `drafts/05-propeller/README.md`.
-For Linnéa: film short 1–3s clips of sketching, model building, workshop work, material close-ups and the finished object in use. A draft reel from the existing images is in `drafts/05-propeller/reel.mp4` (re-cut with `make_reel.py`).
-
-## Images
-The hero images in `portfolio/*/images/` were pulled out of the PDF and are only about 1100px wide. Full-screen needs Figma exports at about 2400–2800px wide, in landscape for full-bleed scenes. Portrait works for split scenes.
-
-## Open questions for Linnéa
-- Which direction (A–D), or which mix (for example, A for home and B for project pages)?
-- Are T-Drink and Sevron in? What was her role on each?
-- Is a Swedish version needed, or English only?
-- Domain: stay on github.io or move to her own domain?
+## Old layout drafts
+The earlier design experiments (directions A–E, SDL, Above, Propeller) were removed from this branch. They are preserved on the `backup-old-site` branch under `drafts/`.
